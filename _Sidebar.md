@@ -1,4 +1,18 @@
-### Mobs
+# Commands 
+
+## Interaction
+* Economy
+* Getting Around
+* Social
+
+#  Gameplay Mechanics
+* AutoCrafters
+* Audio Regions
+* Player Shops
+* Admin Shop
+* Death Backpacks
+
+# Mobs
 
 * [Custom Mobs](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Mobs)
 * [NPCs](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/NPCs)
