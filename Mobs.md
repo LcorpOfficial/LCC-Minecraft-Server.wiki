@@ -19,101 +19,149 @@ Creatures created by Admin means.
 
 Admin Sentinels are admin AI created to protect admin artifacts and locations from prying eyes. They attack all hostiles but are passive towards people unless provoked. When attacking they swarm at high speeds and their health is unknown. It is not recommended to fight them.
 
+## Guard
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Guard|Neutral|⭐⭐⭐★★|
+
+### Description
+
+Guards are intelligent, artificial beings created by the Admins to protect local city governments and to protect towns.
+
+## Giant Creeper
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Giant Creeper|Hostile|⭐⭐⭐★★|
+
+### Description
+
+Modified creeper that had to be taken down by an Admin. Legend says that it attracts normal Creepers that worship it.
+
 ***
 
 # Human
 Player-like beings or NPCs.
 
-## Template Mob
+## Healer Priestess
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Template Mob|Neutral|⭐⭐⭐★★|
+|Healer Priestess|Passive|⭐⭐⭐★★|
 
 ### Description
 
-text goes here
-
-## Template Mob 2
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Template Mob 2|Neutral|⭐⭐⭐★★|
-
-### Description
-
-text goes here 2
+Healer priestesses are humans gifted with healing powers by pixies when they are born. They join people on their adventures when shown the treasure they could acquire. When not with other humans they tend to live amongst the pixies.
 
 ***
 
 # Artificial
 Machines and other Man-Made Entities.
 
-## Template Mob
+## Spectra
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Template Mob|Neutral|⭐⭐⭐★★|
+|Spectra|Passive|⭐⭐⭐★★|
 
 ### Description
 
-text goes here
+The Spectra is a passive being living only in the Far End. They are anomalous creatures that are seemingly sentient mechanical eyeballs. They float for short distances and then land, when killed they drop glow-related items.
+
+
+## Corrupted Golem
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Corrupted Golem|Hostile|⭐⭐⭐★★|
+
+### Description
+
+Corrupted Golems are statues from end cities that were brought to life from AntiAdmin energy which erupted from the Lexicon when the Architect damaged it. After creation, the admin banished them to the Far End where they wander indefinitely.
+
+
 
 ***
 
 # Magical
 Creatures born or created by what can only be described by magic.
 
-## Template Mob
+## Pixies
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Template Mob|Neutral|⭐⭐⭐★★|
+|Pixies|Passive|⭐⭐⭐★★|
 
 ### Description
 
-text goes here
+Pixies are beings of pure light, donning a passive and positive disposition. They heal travelers that are close to them and wish them good luck.
 
 ***
 
 # Undead
 Entities that are from the afterlife.
 
-## Template Mob
+## Skeleton Wizards
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Template Mob|Neutral|⭐⭐⭐★★|
+|Skeleton Wizards|Hostile|⭐⭐⭐★★|
 
 ### Description
 
-text goes here
+Skeleton wizards are capital city palace mages brought back to life, they reincarnate after dying to natural disasters of their element. There are many different variations and they have numerous attacks depending on their elemental variations.
+
+## Skeletal Knight
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Skeletal Knight|Hostile|⭐⭐⭐★★|
+
+### Description
+
+Skeletal Knights served the Skeleton King in his reign of terror. They have a craving to fight and travel the lands in search of powerful opponents.
+
+## Wraith
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Wraith|Hostile|⭐⭐⭐★★|
+
+### Description
+
+The Wraith is a dark reaper-like entity that can phase through walls. They chase those who wander too close mercilessly. While their defense is low their ability to fly gives them the advantage in the Far End.
+
+
+
+***
 
 # Demonic
 Entities that originate in the Demon Realm.
 
-## Template Mob
+## Demons
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Template Mob|Neutral|⭐⭐⭐★★|
+|Demons|Hostile|⭐⭐⭐★★|
 
 ### Description
 
-text goes here
+Demons inhabit the Demon Realm serving the Princess and the King. They can be male or female and tend to live civilized lives with their time spent partying when not in service.
+
 
 ***
 
 # Animal
 Natural living Creatures from the overworld.
 
-## Template Mob
+## Frogs
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Template Mob|Neutral|⭐⭐⭐★★|
+|Frogs|Passive|⭐⭐⭐★★|
 
 ### Description
 
-text goes here
+Frogs are passive animals that live in swamps, rivers, and on beaches. They drop phantom membranes and slimeballs. 
 
