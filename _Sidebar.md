@@ -3,7 +3,8 @@
 ### Interaction
 * [Economy](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Economy)
 * [Getting Around](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Getting-Around)
-* Social
+* [Social](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Social)
+* [Rank Commands](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Rank-Commands)
 
 #  Gameplay Mechanics
 * [AutoCrafters](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/AutoCrafters)
