@@ -10,7 +10,7 @@ key:
 Creatures created by Admin means.
 
 ## Admin Sentinel
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+![placeholder](https://media.lcorpcity.com/img/web/sentinel.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Admin Sentinel|Neutral|⭐⭐⭐★★|
