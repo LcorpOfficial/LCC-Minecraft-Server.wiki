@@ -1,7 +1,7 @@
 # Commands 
 
 ### Interaction
-* Economy
+* [Economy](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Economy)
 * Getting Around
 * Social
 
