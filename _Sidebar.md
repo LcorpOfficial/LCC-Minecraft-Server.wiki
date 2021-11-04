@@ -11,7 +11,7 @@
 * Player Shops
 * Admin Shop
 * Death Backpacks
-* Admin Enchants
+* [Admin Enchants](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Admin-Enchants)
 
 # Mobs
 
