@@ -8,7 +8,7 @@
 #  Gameplay Mechanics
 * [AutoCrafters](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/AutoCrafters)
 * Audio Regions
-* Player Shops
+* [Player Shops](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Player-Shops)
 * Admin Shop
 * Death Backpacks
 * [Admin Enchants](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Admin-Enchants)
