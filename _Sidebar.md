@@ -2,7 +2,7 @@
 
 ### Interaction
 * [Economy](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Economy)
-* Getting Around
+* [Getting Around](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Getting-Around)
 * Social
 
 #  Gameplay Mechanics
