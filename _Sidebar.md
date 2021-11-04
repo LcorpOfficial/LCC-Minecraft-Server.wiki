@@ -6,7 +6,7 @@
 * Social
 
 #  Gameplay Mechanics
-* AutoCrafters
+* [AutoCrafters](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/AutoCrafters)
 * Audio Regions
 * Player Shops
 * Admin Shop
