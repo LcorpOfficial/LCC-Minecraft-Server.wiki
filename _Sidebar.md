@@ -1,3 +1,4 @@
+# [Home](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki)
 # Commands 
 
 ### Interaction
