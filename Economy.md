@@ -7,7 +7,7 @@
 | Command | Summary | Arguments |
 |-|-|-|
 | `/shop <section>` | Opens the Admin Shop to buy/sell to the server. |Blocks, Farming, Ores|
-| `/sellall <args>` | Opens the Admin Shop to a particular category. |hand, itemtype|
+| `/sellall <args>` | Opens the Admin Shop to a particular category. |hand, item type|
 
 
 ## AuctionHouse Commands
