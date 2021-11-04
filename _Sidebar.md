@@ -15,6 +15,7 @@
 * [Death Backpacks](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Death-Backpacks)
 * [Admin Enchants](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Admin-Enchants)
 * [Real Estate](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Real-Estate)
+* [Shulker Packs](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Shulker-Packs)
 
 # Mobs
 
