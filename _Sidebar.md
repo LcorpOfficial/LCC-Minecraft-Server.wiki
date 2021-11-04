@@ -11,6 +11,7 @@
 * Player Shops
 * Admin Shop
 * Death Backpacks
+* Admin Enchants
 
 # Mobs
 
