@@ -34,6 +34,16 @@ Player-like beings or NPCs.
 
 text goes here
 
+## Template Mob 2
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Template Mob 2|Neutral|⭐⭐⭐★★|
+
+### Description
+
+text goes here 2
+
 ***
 
 # Artificial
