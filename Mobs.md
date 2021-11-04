@@ -80,7 +80,15 @@ The Spectra is a passive being living only in the Far End. They are anomalous cr
 
 Corrupted Golems are statues from end cities that were brought to life from AntiAdmin energy which erupted from the Lexicon when the Architect damaged it. After creation, the admin banished them to the Far End where they wander indefinitely.
 
+## Armored Blaze
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Armored Blaze|Agressive|⭐⭐⭐★★|
 
+### Description
+
+Armored Blazes are large creatures with Netherite-plated armor made by ancient Piglins. They originally were made to protect Bastions from intruders but now wander the Nether aimlessly. They have a stonecutter blade attached to their arm making it a devastating weapon. Over the past thousands of years, they have forgotten how to fly and shoot fireballs making them distant from their armorless counterparts.
 
 ***
 
