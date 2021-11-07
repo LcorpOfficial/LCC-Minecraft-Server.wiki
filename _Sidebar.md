@@ -16,7 +16,7 @@
 * [Admin Enchants](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Admin-Enchants)
 * [Real Estate](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Real-Estate)
 * [Shulker Packs](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Shulker-Packs)
-* [Map Art](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Map-art)
+* [Custom Map Art](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Map-art)
 * [Custom Crafting](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Custom-Crafting)
 
 # Mobs
