@@ -26,4 +26,4 @@ Some Audio Regions can be set with other rules, listed here:
 * give (1) Potion Effect
 * Set a welcome message in this format: `Now entering: Name of Place`
 
-Click here to create a new request :[Request Template](https://github.com/LcorpOfficial/LCC-Minecraft-Server/issues/new?assignees=&labels=Audio+Region&template=Audio+Region+Request.yml&title=%5BAUDIO+REQUEST%5D+%3Ctitle%3E)
+Click here to create a new request: [Request Template](https://github.com/LcorpOfficial/LCC-Minecraft-Server/issues/new?assignees=&labels=Audio+Region&template=Audio+Region+Request.yml&title=%5BAUDIO+REQUEST%5D+%3Ctitle%3E)
