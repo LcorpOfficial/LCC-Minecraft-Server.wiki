@@ -1,1 +1,1 @@
-mapart info goes here
+Map art go in this text - Strawberry made original Page - Juan Edited.
