@@ -39,7 +39,6 @@
 | Command | Summary | Arguments |
 |-|-|-|
 | Formatting Codes | Use Minecraft formatting codes in signs, chat, item names, and your nickname |[Format Codes](https://wiki.ess3.net/mc/)|
-| `/hat` | wear the item from your hand on your head ||
 
 ## Elite +
 
