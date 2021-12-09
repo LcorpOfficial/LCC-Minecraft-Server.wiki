@@ -116,9 +116,15 @@ Entities that are from the afterlife.
 |-|-|-|
 |Skeleton Wizards|Hostile|⭐⭐⭐★★|
 
+## Polter
+![placeholder](https://media.lcorpcity.com/img/web/polter.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Polter|Hostile|⭐★★★★|
+
 ### Description
 
-Skeleton wizards are capital city palace mages brought back to life, they reincarnate after dying to natural disasters of their element. There are many different variations and they have numerous attacks depending on their elemental variations.
+Polters haunt locations that have seen great horrors, floating through the walls and corridors attempting to scare off trespassers.
 
 ## Skeletal Knight
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
