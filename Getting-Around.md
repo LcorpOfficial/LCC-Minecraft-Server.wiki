@@ -8,6 +8,7 @@
 
 | Command | Summary | Arguments |
 |-|-|-|
+|`/wild`|Choose a Biome or have one chosen for you!||
 | `/sethome <args>` | Sets a home to your current location. Setting a home with the same name as an existing one will overwrite the old one. |name|
 | `/home <args>` | Teleports you to the specified home. |hand, name|
 | `/delhome <args>` | Deletes the specified home. |hand, name|
