@@ -107,7 +107,7 @@ Armored Blazes are large creatures with Netherite-plated armor made by ancient P
 Creatures born or created by what can only be described by magic.
 
 ## Pixies
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+![placeholder](https://media.lcorpcity.com/img/web/pixie.gif)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Pixies|Passive|⭐⭐⭐★★|
