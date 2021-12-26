@@ -20,7 +20,7 @@ Creatures created by Admin means.
 Admin Sentinels are admin AI created to protect admin artifacts and locations from prying eyes. They attack all hostiles but are passive towards people unless provoked. When attacking they swarm at high speeds and their health is unknown. It is not recommended to fight them.
 
 ## Guard
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+![placeholder](https://media.lcorpcity.com/img/web/guards.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Guard|Neutral|⭐⭐⭐★★|
