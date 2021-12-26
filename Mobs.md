@@ -23,7 +23,7 @@ Admin Sentinels are admin AI created to protect admin artifacts and locations fr
 ![placeholder](https://media.lcorpcity.com/img/web/guards.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Guard|Neutral|⭐⭐⭐★★|
+|Guard|Neutral|⭐⭐★★★|
 
 ### Description
 
@@ -33,7 +33,7 @@ Guards are intelligent, artificial beings created by the Admins to protect local
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Giant Creeper|Hostile|⭐⭐⭐★★|
+|Giant Creeper|Hostile|⭐⭐⭐⭐⭐|
 
 ### Description
 
@@ -48,7 +48,7 @@ Player-like beings or NPCs.
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Healer Priestess|Passive|⭐⭐⭐★★|
+|Healer Priestess|Passive|⭐★★★★|
 
 ### Description
 
@@ -63,7 +63,7 @@ Machines and other Man-Made Entities.
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Spectra|Passive|⭐⭐⭐★★|
+|Spectra|Passive|⭐★★★★|
 
 ### Description
 
@@ -95,7 +95,7 @@ Corrupted Golems are statues from end cities that were brought to life from Anti
 ![placeholder](https://media.lcorpcity.com/img/web/armorblaze.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Armored Blaze|Agressive|⭐⭐⭐★★|
+|Armored Blaze|Agressive|⭐⭐⭐⭐★|
 
 ### Description
 
@@ -110,7 +110,7 @@ Creatures born or created by what can only be described by magic.
 ![placeholder](https://media.lcorpcity.com/img/web/pixie.gif)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Pixies|Passive|⭐⭐⭐★★|
+|Pixies|Passive|⭐★★★★|
 
 ### Description
 
@@ -125,7 +125,7 @@ Entities that are from the afterlife.
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Skeleton Wizards|Hostile|⭐⭐⭐★★|
+|Skeleton Wizards|Hostile|⭐⭐★★★|
 
 ## Polter
 ![placeholder](https://media.lcorpcity.com/img/web/polter.png)
@@ -184,7 +184,7 @@ Natural living Creatures from the overworld.
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Frogs|Passive|⭐⭐⭐★★|
+|Frogs|Passive|⭐★★★★|
 
 ### Description
 
