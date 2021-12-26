@@ -70,6 +70,17 @@ Machines and other Man-Made Entities.
 The Spectra is a passive being living only in the Far End. They are anomalous creatures that are seemingly sentient mechanical eyeballs. They float for short distances and then land, when killed they drop glow-related items.
 
 
+## Runelith
+![placeholder](https://media.lcorpcity.com/img/web/runelith.gif)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Runelith|Hostile|⭐⭐⭐⭐★|
+
+### Description
+
+The Runelith is a floating golem that patrols the Far End, firing elemental magic attacks at foes or bashing them up close.
+
+
 ## Corrupted Golem
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
