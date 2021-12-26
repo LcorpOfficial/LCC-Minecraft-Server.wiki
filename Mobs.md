@@ -70,6 +70,17 @@ Machines and other Man-Made Entities.
 The Spectra is a passive being living only in the Far End. They are anomalous creatures that are seemingly sentient mechanical eyeballs. They float for short distances and then land, when killed they drop glow-related items.
 
 
+## Furnace Golem
+![placeholder](https://media.lcorpcity.com/img/web/furnacegolem.gif)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Furnace Golem|Neutral|⭐★★★★|
+
+### Description
+
+Furnace Golems inhabit Capital city and Wiffatown, and run off burning coal. They are automatons that assist civilians in day to day life.
+
+
 ## Runelith
 ![placeholder](https://media.lcorpcity.com/img/web/runelith.gif)
 | Name | Alignment | Difficulty |
