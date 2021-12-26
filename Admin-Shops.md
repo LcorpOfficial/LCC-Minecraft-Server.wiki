@@ -4,4 +4,4 @@
 
 * For the most part, there will be limited amounts of items available to buy and sell in this system. The basics, like seeds for farming, standard block types, and ore blocks will be available for now. 
 
-* Unlimited shops managed by Admins will only be special items in a designated set of shops, and all special server items (speaker vouchers, LCC banners, etc) will exist solely on AuctionHouse `/ah`. Chest-Based shops are to be player-run from here on out.
+* Unlimited shops managed by Admins will only be special items in a designated set of shops, and all special server items (speaker vouchers, LCC banners, etc) will exist solely in the admin category in `/shop`, or on AuctionHouse `/ah`. Chest-Based shops are to be player-run from here on out.
