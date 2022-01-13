@@ -1,4 +1,4 @@
-![backpack](https://minecraft-heads.com/media/k2/items/cache/1b56d005723ad175e526bbe57567b8ab_XS.jpg)
+![backpack](https://static.wixstatic.com/media/5e2ff2_da7fd6691bc144d7b9e5c6d14e2fc7a8~mv2.png/v1/fill/w_88,h_96,al_c,lg_1,q_85/backpack.webp)
 
 ## Features:
 
