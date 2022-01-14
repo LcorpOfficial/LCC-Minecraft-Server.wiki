@@ -19,6 +19,7 @@
 * [Shulker Packs](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Shulker-Packs)
 * [Custom Map Art](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Map-art)
 * [Custom Crafting](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Custom-Crafting)
+* [Player Elevator](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Player-Elevator)
 
 # Mobs
 
