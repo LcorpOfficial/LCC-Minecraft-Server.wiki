@@ -166,7 +166,7 @@ Skeletal Knights served the Skeleton King in his reign of terror. They have a cr
 
 ### Description
 
-The Wraith is a dark reaper-like entity that can phase through walls. They chase those who wander too close mercilessly. While their defense is low their ability to fly gives them the advantage in the Far End.
+The Wraith is a dark reaper-like entity that can phase through walls. They chase those who wander too close mercilessly. While their defense is low their ability to fly gives them the advantage in the Far End. Flying away won't save you, as they have learnt how to use Elytras.
 
 
 
