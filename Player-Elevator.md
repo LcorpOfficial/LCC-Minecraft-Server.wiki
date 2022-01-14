@@ -11,4 +11,4 @@ How to use
 - "Jump" to go up
 - "Crouch" to go down
 
-![elevator](http://lcorphq.ddns.net:6969/files/wiki/elevator.png)
+![elevator](http
