@@ -20,7 +20,7 @@
 * [Custom Map Art](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Map-art)
 * [Custom Crafting](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Custom-Crafting)
 * [Player Elevators](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Player-Elevator)
-* [Karma & Alignment](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Karma-Alignment)
+* [Karma & Alignment](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Karma--&-Alignment)
 
 # Mobs
 
