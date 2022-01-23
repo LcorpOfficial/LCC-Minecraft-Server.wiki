@@ -10,3 +10,33 @@
 | `/tpahere <args>` | Request a player to teleport to you. |name|
 | `/tpyes` | Accept a teleport request. ||
 | `/tpno` | Deny a teleport request. ||
+
+## Color Codes
+
+### Color Code and Text Formatting:
+Color codes can be used in signs, chat, items names, and your nickname.
+
+* **Baron** rank and above is required.
+
+
+![](https://cdn.discordapp.com/attachments/934197347720757309/934683956408901632/Colors.PNG)
+
+
+|**Code**|**Example**| |**Code**|**Example**|
+|-|-|-|-|-|
+| &l | **bold** | | &7 | gray |
+| &m | ~~strikethrough~~ | | &8 | dark_gray |
+| &n | <u>underline</u> | | &9 | blue |
+| &o | _italic_ | | &a | green |
+| &0 | black | | &b | aqua |
+| &1 | dark_blue | | &c | red |
+| &2 | dark_green | | &d | light_purple |
+| &3 | dark_aqua | | &e | yellow |
+| &4 | dark_red | | &f | white |
+| &5 | dark_purple | | &6 | gold |
+
+* **Elite+** rank is required.
+
+|**Code**|**Example**|
+|-|-|
+| &k | §nXXX§rYYY | 
