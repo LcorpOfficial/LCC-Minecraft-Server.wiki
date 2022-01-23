@@ -6,7 +6,6 @@
 * [Getting Around](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Getting-Around)
 * [Social](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Social)
 * [Rank Commands](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Rank-Commands)
-* [Communications](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Communications)
 
 #  Gameplay Mechanics
 * [AutoCrafters](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/AutoCrafters)
