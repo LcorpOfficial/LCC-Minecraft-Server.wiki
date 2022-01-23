@@ -35,6 +35,13 @@ Color codes can be used in signs, chat, items names, and your nickname.
 | &4 | dark_red | | &f | white |
 | &5 | dark_purple | | &6 | gold |
 
+* **Hex Colors**
+
+Use this format before a message (same as using & codes) for hex colors. 
+> *this only works in chat.
+
+`[color=#6f6f6f] Test`
+
 * **Elite+** rank is required.
 
 |**Code**|**Example**|
