@@ -3,7 +3,7 @@
 ### Color Code and Text Formatting:
 Color codes can be used in signs, chat, items names, and your nickname.
 
-* ##Baron## rank and above is required.
+* **Baron** rank and above is required.
 
 
 ![](https://cdn.discordapp.com/attachments/934197347720757309/934683956408901632/Colors.PNG)
