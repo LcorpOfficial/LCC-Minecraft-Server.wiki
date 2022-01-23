@@ -6,7 +6,7 @@
 ![](https://cdn.discordapp.com/attachments/934197347720757309/934683956408901632/Colors.PNG)
 
 
-|Code|Example| |Code|Example|
+|**Code**|**Example**| |**Code**|**Example**|
 |-|-|-|-|-|
 | &k | §nXXX§rYYY | | &6 | gold |
 | &l | **bold** | | &7 | gray |
