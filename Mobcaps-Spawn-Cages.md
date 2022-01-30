@@ -22,26 +22,26 @@
 
 | Mob Type | Can Mobcap | Spawn Cage |
 |-|-|-|
-EVOKER | no | yes |
-VEX | no | yes |
-VINDICATOR | no | yes |
-MAGMA CUBE | no | yes |
-CAVE SPIDER | no | yes |
-PIG ZOMBIE | no | yes |
+EVOKER | yes | no |
+VEX | yes | yes |
+VINDICATOR | yes | no |
+MAGMA CUBE | yes | yes |
+CAVE SPIDER | yes | yes |
+PIG ZOMBIE | yes | yes |
 MUSHROOM COW | yes | yes |
-CREEPER | no | yes |
-WITHER SKELETON | no | yes |
-STRAY | no | yes |
-SKELETON | no | yes |
-SPIDER | no | yes |
-HUSK | no | yes |
+CREEPER | yes | yes |
+WITHER SKELETON | yes | yes |
+STRAY | yes | yes |
+SKELETON | yes | yes |
+SPIDER | yes | yes |
+HUSK | yes | yes |
 ZOMBIE VILLAGER | yes | no |
-ZOMBIE | no | yes |
-SLIME | no | yes |
-GHAST | no | yes |
-ENDERMAN | no | yes |
-SILVERFISH | no | yes |
-BLAZE | no | yes |
+ZOMBIE | yes | yes |
+SLIME | yes | yes |
+GHAST | yes | yes |
+ENDERMAN | yes | yes |
+SILVERFISH | yes | yes |
+BLAZE | yes | yes |
 PIG | yes | yes |
 SHEEP | yes | yes |
 COW | yes | yes |
@@ -51,19 +51,19 @@ WOLF | yes | yes |
 VILLAGER | yes | no |
 OCELOT | yes | yes |
 BAT | yes | yes |
-WITCH | no | yes |
-ZOMBIE HORSE | no | yes |
+WITCH | no | no |
+ZOMBIE HORSE | yes | yes |
 SKELETON HORSE | yes | yes |
 LLAMA | yes | yes |
 DONKEY | yes | yes |
 MULE | yes | yes |
 HORSE | yes | yes |
-ENDERMITE | no | yes |
-ELDER GUARDIAN | no | yes |
-GUARDIAN | no | yes |
+ENDERMITE | yes | yes |
+ELDER GUARDIAN | no | no |
+GUARDIAN | yes | yes |
 RABBIT | yes | yes |
 POLAR BEAR | yes | yes |
-SHULKER | no | yes |
+SHULKER | yes | yes |
 PARROT | yes | yes |
 SALMON | yes | yes |
 TROPICAL FISH | yes | yes |
@@ -73,20 +73,20 @@ DOLPHIN | yes | yes |
 PHANTOM | yes | yes |
 COD | yes | yes |
 DROWNED | yes | yes |
-PILLAGER | yes | yes |
+PILLAGER | yes | no |
 FOX | yes | yes |
 PANDA | yes | yes |
 CAT | yes | yes |
 BEE | yes | yes |
-RAVAGER | no | yes |
+RAVAGER | yes | no |
 WANDERING TRADER | yes | no |
 TRADER LLAMA | yes | yes |
-ZOGLIN | no | yes |
-ZOMBIFIED PIGLIN | no | yes |
-STRIDER | no | yes |
+ZOGLIN | yes | yes |
+ZOMBIFIED PIGLIN | yes | yes |
+STRIDER | yes | yes |
 HOGLIN | yes | yes |
-PIGLIN | no | yes |
-PIGLIN_BRUTE | no | yes |
+PIGLIN | yes | no |
+PIGLIN_BRUTE | yes | no |
 GOAT | yes | yes |
 GLOW SQUID | yes | yes |
 AXOLOTL | yes | yes |
