@@ -1,5 +1,7 @@
 ## Mob Capture Capsules (Mobcaps)
 
+![mobcap](https://media.lcorpcity.com/img/web/mobcap.png)
+
 • Mobcaps can only be used once a player has reached Citizen.
 
 • Throw the Mobcap to capture a mob into a capsule, which you can respawn.
