@@ -79,3 +79,4 @@
 | `/help <page>` | Opens the Help menu. |gameplay, claims, economy, shops, warps, interaction, backpacks, quests, ranks|
 | `/back` | Returns you to the last location you teleported from. Requires Member rank or higher. |
 | `/spellbook` | Gives you a Spellbook.  Right click the Spellbook in game for more help. |
+| `/ticket, /helpop, /report` | Sends a help request/helpop to the staff team. |
