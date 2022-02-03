@@ -1,5 +1,4 @@
 # [Main Page](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki)
-# [FAQ](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/FAQ)
 # Commands 
 
 ### Interaction
@@ -9,6 +8,7 @@
 * [Rank Commands](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Rank-Commands)
 
 #  Gameplay Mechanics
+### [FAQ](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/FAQ)
 * [AutoCrafters](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/AutoCrafters)
 * [Audio Regions](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Audio-Regions)
 * [Player Shops](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Player-Shops)
