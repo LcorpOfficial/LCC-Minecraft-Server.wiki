@@ -1,4 +1,5 @@
 # [Main Page](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki)
+# [FAQ](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/FAQ)
 # Commands 
 
 ### Interaction
