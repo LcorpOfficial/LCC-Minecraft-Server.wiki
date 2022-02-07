@@ -83,7 +83,7 @@ BEE | yes | yes |
 RAVAGER | yes | no |
 WANDERING TRADER | yes | no |
 TRADER LLAMA | yes | yes |
-ZOGLIN | yes | yes |
+ZOGLIN | yes | no |
 ZOMBIFIED PIGLIN | yes | yes |
 STRIDER | yes | yes |
 HOGLIN | yes | yes |
