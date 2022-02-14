@@ -43,6 +43,9 @@
 | `/containertrust <name>` | Allow access to containers to your claim |Player Name/all|
 | `/accesstrust <name>` | Allow access to lecterns and trapdoors in your claim |Player Name/all|
 | `/permissiontrust <name>` | Allow others to run /trust, /containertrust, accesstrust in your claim |Player Name/all|
+| `/claimdisplayname <name>` | Sets the claim name to be displayed on the sidebar ingame ||
+| `/cuboid` | Sets claim editor to 3 dimentional editing. ||
+| `/basicclaims` | Sets claim to basic mode. Cannot make Subdivisions within this mode.||
 
 
 ## Real Estate Commands
