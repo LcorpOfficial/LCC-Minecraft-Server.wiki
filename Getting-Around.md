@@ -46,7 +46,8 @@
 | `/claimdisplayname <name>` | Sets the claim name to be displayed on the sidebar ingame ||
 | `/cuboid` | Sets claim editor to 3 dimentional editing. ||
 | `/basicclaims` | Sets claim to basic mode. Cannot make Subdivisions within this mode.||
-
+| `/gd claim transfer` | Allows transfer of a claim from one person to another. ||
+| `/gd help` | Shows all commands involving GriefDefender. ||
 
 ## Real Estate Commands
 
