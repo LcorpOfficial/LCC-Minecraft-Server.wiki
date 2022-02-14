@@ -67,7 +67,9 @@ A player can also create 3 types of claims:
 
 ## Basic
 
-A BASIC claim is exactly that; a basic, top-level claim. This claim can be converted into a town claim, or have subdivisions inside of it. You can rent or sell these claims as well. They follow the standard protection coverage as claims typically do, for example preventing untrusted players from accessing chests, trapdoors (NOT DOORS OR PRESSURE PLATES), etc etc.
+A BASIC claim is exactly that; a basic, top-level claim. This claim can be converted into a town claim, or have subdivisions inside of it. You can rent or sell these claims as well. They follow the standard protection coverage as claims typically do.
+
+> Coverage of claims involved preventing untrusted players from accessing chests, trapdoors (NOT DOORS OR PRESSURE PLATES), etc.
 
 ## Subdivision
 
