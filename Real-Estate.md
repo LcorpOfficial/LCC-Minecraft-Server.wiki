@@ -8,6 +8,7 @@ There are 3 different usage types: Selling, Renting and Leasing claims.
 Selling a claim transfers it to the buyer once bought. The seller loses all his right over the claim once sold. By default, a player cannot sell subclaim, since it's impossible to transfer ownership over a subclaim.
 
 To sell a claim, you simply need to setup a sign as follows:
+
 ![re](https://user-images.githubusercontent.com/32039535/56852720-f319cb00-691e-11e9-8d43-0b398984f177.PNG)
 
 The sign will then change into a selling sign:
@@ -48,3 +49,69 @@ To create a lease for a claim, you only need to place a sign containing these de
 This indicates a lease consisting of 3 payments of 10 dollars, each separated by one day.
 
 Again, **crouch+right click** for information and **right click** to accept the lease contract. The sign will get destroyed as soon as someone accepts the contract.
+
+# Claiming
+
+
+A player can create claims in two types of modes:
+
+## 2D
+A 2D claim creates a claim by AREA (X and Z). It creates the claim from bedrock (lowest block point) to sky (max Y level) in the world you are in. This mode is the most user friendly as it doesn't require the player to worry about block height or other players claiming above or below their claims. By default all players default to this mode.
+
+## 3D
+A 3D claim creates a claim by VOLUME (X, Y, and Z). It is the same as 2D except it respects the block height from your selections. This mode is ideal perfect for subdivisions (child claims). For example, if you wanted to create a building with floors you could use this mode so the height is respected.
+Note: To switch to this mode, use the command `/cuboid` To exit back to 2D mode, enter the same command.
+
+
+A player can also create 3 types of claims:
+
+## Basic
+
+A BASIC claim is exactly that; a basic, top-level claim. This claim can be converted into a town claim, or have subdivisions inside of it. You can rent or sell these claims as well. They follow the standard protection coverage as claims typically do, for example preventing untrusted players from accessing chests, trapdoors (NOT DOORS OR PRESSURE PLATES), etc etc.
+
+## Subdivision
+
+A SUBDIVISION claim is a smaller claim within a BASIC claim. This claim cannot be converted into a town claim, or have subdivisions inside of it. You can rent or sell these claims, however. They also follow the standard protection coverage as well. They are ideally used for rentable rooms, floors, etc within a building or similar.
+
+## Town
+
+A TOWN claim is a special claim. Players can only have 1 TOWN claim at a time. TOWN claims can have BASIC claims with or without subdivisions inside of them. You cannot rent or sell these claims. They follow the standard protection coverage as well. TOWN claims are best when used for cities that will have BASIC claims for plots or similar.
+
+## Claim Management
+
+Make sure to set your claim's Display Name by either using `/claimdisplayname <name>` or by using the claim inspection tool/menu (Right+Click with a stick) 
+
+## Claim Menu
+
+You can open the menu for a claim by using `/claiminfo` inside it or Right+Clicking it with a stick.
+There are various options inside this menu, but we will be covering the main points of interest.
+
+![claim menu](https://media.lcorpcity.com/img/web/chatmenu.png)
+
+## Upper Tabs
+
+![claim menu](https://media.lcorpcity.com/img/web/tabmenu.png)
+
+ `[CLAIM]` Options and info about the current claim
+
+ `[COMMANDS]` Lists available commands involving claims
+
+ `[FLAGS]` Unused
+
+ `[PLAYER]` Info about the player that owns the claim
+
+ `[TRUST]` Manage and view the claim's trust levels (accesstrust, build, container, manager)
+
+## Claim Management Page
+
+![claim menu](https://media.lcorpcity.com/img/web/claimscreen.png)
+
+`[Type]` See or set the type of claim
+
+`[ID/Displayname]` Set or view your Claim's Display Name.
+
+> It is highly encouraged to set a Display Name so you can find it with `claimslist` and see it on the sidebar's "Location" slot.
+
+`[Owner]` The name of the owner of the claim.
+
+`[Notifications]` Set an actionbar, title, or subtitle greeting or farewell message for your claim.
