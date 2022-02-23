@@ -199,5 +199,5 @@ Natural living Creatures from the overworld.
 
 ### Description
 
-Frogs are passive animals that live in swamps, rivers, and on beaches. They drop phantom membranes and slimeballs. 
+Frogs are passive animals that live in swamps, rivers, and on beaches. Frogs will jump comically far if startled by touching them. They drop phantom membranes and slimeballs. 
 
