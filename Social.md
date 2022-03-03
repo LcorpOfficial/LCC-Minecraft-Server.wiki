@@ -37,8 +37,8 @@ Color codes can be used in signs, chat, items names, and your nickname.
 
 * **Hex Colors**
 
-Use this format before a message (same as using & codes) for hex colors. 
-> *this only works in chat.
+Use this code for hex colors. 
+> *this does not work in anvils.
 
 `&#5555FFTest`
 
