@@ -40,7 +40,7 @@ Color codes can be used in signs, chat, items names, and your nickname.
 Use this format before a message (same as using & codes) for hex colors. 
 > *this only works in chat.
 
-`[color=#6f6f6f] Test`
+`&#5555FFTest`
 
 * **Elite+** rank is required.
 
