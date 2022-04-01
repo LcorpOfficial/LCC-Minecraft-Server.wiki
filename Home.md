@@ -24,7 +24,7 @@ LCC is a Survival RPG server. Features include MCMMO Skill Leveling, a rich hist
 ### Server IP:
 LcorpCity.com
 ### Version:
-Java 1.18.1
+Java 1.18.1+
 
 ### **Links:**
 
