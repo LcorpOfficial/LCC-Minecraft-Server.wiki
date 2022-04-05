@@ -10,7 +10,7 @@
 
 • Dying to lava or the void will place your backpack on land nearby.
 
-• A Backpack will not drop & you will keep your inventory if you die from PVP, if you are fighting in the Colosseum, fighting in a boss realm, or in Pikaderp.
+• A Backpack will not drop & you will keep your inventory if you die from PVP, if you are fighting in the Colosseum, or fighting in a boss realm.
 
 • You can check where your Backpacks are from the SpellBook or with `/aclist`.
 
