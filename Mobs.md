@@ -125,7 +125,7 @@ Creatures born or created by what can only be described by magic.
 
 ### Description
 
-Pixies are beings of pure light, donning a passive and positive disposition. They heal travelers that are close to them and wish them good luck.  You can right click them with a bottle to capture them.
+Pixies are beings of pure light, donning a passive and positive disposition. They heal travelers that are close to them and wish them good luck.  You can right-click them with a glass bottle to capture them.
 
 ***
 
