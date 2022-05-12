@@ -168,6 +168,16 @@ Skeletal Knights served the Skeleton King in his reign of terror. They have a cr
 
 The Wraith is a dark reaper-like entity that can phase through walls. They chase those who wander too close mercilessly. While their defense is low their ability to fly gives them the advantage in the Far End. Flying away won't save you, as they have learnt how to use Elytras.
 
+## Fallen Soldier
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Fallen Soldier|Hostile|⭐★★★★|
+
+### Description
+
+Fallen soldiers were once guards of Capital City.  After death, they resumed their duties, patrolling and guarding the catacombs of the city to protect their new, skeletal king.
+
 
 
 ***
@@ -200,4 +210,34 @@ Natural living Creatures from the overworld.
 ### Description
 
 Frogs are passive animals that live in swamps, rivers, and on beaches. Frogs will jump comically far if startled by touching them. They drop phantom membranes and slimeballs. 
+
+## Cardinals
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Cardinals|Passive|⭐★★★★|
+
+### Description
+
+Cardinals are passive birds that live in forests.  You can identify them by their crimson red feathers, and their chirping.
+
+## Vultures
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Vultures|Passive|⭐★★★★|
+
+### Description
+
+Vultures are passive birds, able to be spotted in deserts and badlands biomes.  They circle and swoop down to pick up the remains of those unfortunate enough to perish.
+
+## Penguins
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Penguins|Passive|⭐★★★★|
+
+### Description
+
+Penguins are passive birds that reside in frozen biomes.  They can be seen slipping and sliding along the ice.
 
