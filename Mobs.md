@@ -39,11 +39,31 @@ Player-like beings or NPCs.
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Bandits|Passive|⭐⭐★★★|
+|Bandits|Hostile|⭐⭐★★★|
 
 ### Description
 
 Bandits are humans whom prey on the weak and frail, and the occasional adventurer.  While weak by themselves, they can be more than a problem when in numbers.
+
+## Adventurers
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Bandits|Neutral|⭐★★★★|
+
+### Description
+
+Adventurers are common folk who wanted to explore the world and help others, and can be seen all across the land.  They utilize swords as their prefered weapon, and can be a nusiance if you fight them.
+
+## Civilians
+![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Bandits|Passive|⭐★★★★|
+
+### Description
+
+Civilians are simple-minded folk who reside in towns and safe areas.  While they won't fight back if you hit them, you can certainly expect guards to find you shortly.
 
 ***
 
