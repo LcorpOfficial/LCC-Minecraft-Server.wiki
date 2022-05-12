@@ -29,30 +29,21 @@ Admin Sentinels are admin AI created to protect admin artifacts and locations fr
 
 Guards are intelligent, artificial beings created by the Admins to protect local city governments and to protect towns.
 
-## Giant Creeper
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Giant Creeper|Hostile|⭐⭐⭐⭐⭐|
-
-### Description
-
-Modified creeper that had to be taken down by an Admin. Legend says that it attracts normal Creepers that worship it.
 
 ***
 
 # Human
 Player-like beings or NPCs.
 
-## Healer Priestess
+## Bandits
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
-|Healer Priestess|Passive|⭐★★★★|
+|Bandits|Passive|⭐⭐★★★|
 
 ### Description
 
-Healer priestesses are humans gifted with healing powers by pixies when they are born. They join people on their adventures when shown the treasure they could acquire. When not with other humans they tend to live amongst the pixies.
+Bandits are humans whom prey on the weak and frail, and the occasional adventurer.  While weak by themselves, they can be more than a problem when in numbers.
 
 ***
 
