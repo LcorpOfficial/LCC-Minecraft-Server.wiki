@@ -36,7 +36,7 @@ Guards are intelligent, artificial beings created by the Admins to protect local
 Player-like beings or NPCs.
 
 ## Bandits
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+![placeholder](https://media.lcorpcity.com/img/web/bandit.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Bandits|Hostile|⭐⭐★★★|
@@ -46,7 +46,7 @@ Player-like beings or NPCs.
 Bandits are humans whom prey on the weak and frail, and the occasional adventurer.  While weak by themselves, they can be more than a problem when in numbers.
 
 ## Adventurers
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+![placeholder](https://media.lcorpcity.com/img/web/adventurer.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Bandits|Neutral|⭐★★★★|
@@ -56,7 +56,7 @@ Bandits are humans whom prey on the weak and frail, and the occasional adventure
 Adventurers are common folk who wanted to explore the world and help others, and can be seen all across the land.  They utilize swords as their prefered weapon, and can be a nusiance if you fight them.
 
 ## Civilians
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+![placeholder](https://media.lcorpcity.com/img/web/citizen.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Bandits|Passive|⭐★★★★|
@@ -170,7 +170,7 @@ Polters haunt locations that have seen great horrors, floating through the walls
 Skeletal Knights served the Skeleton King in his reign of terror. They have a craving to fight and travel the lands in search of powerful opponents.
 
 ## Wraith
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+![placeholder](https://media.lcorpcity.com/img/web/wraith.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Wraith|Hostile|⭐⭐⭐★★|
@@ -180,7 +180,7 @@ Skeletal Knights served the Skeleton King in his reign of terror. They have a cr
 The Wraith is a dark reaper-like entity that can phase through walls. They chase those who wander too close mercilessly. While their defense is low their ability to fly gives them the advantage in the Far End. Flying away won't save you, as they have learnt how to use Elytras.
 
 ## Fallen Soldier
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+![placeholder](https://media.lcorpcity.com/img/web/fallensoldier.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Fallen Soldier|Hostile|⭐★★★★|
@@ -197,7 +197,7 @@ Fallen soldiers were once guards of Capital City.  After death, they resumed the
 Entities that originate in the Demon Realm.
 
 ## Demons
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+![placeholder](https://media.lcorpcity.com/img/web/demons.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Demons|Hostile|⭐⭐⭐★★|
@@ -223,7 +223,7 @@ Natural living Creatures from the overworld.
 Frogs are passive animals that live in swamps, rivers, and on beaches. Frogs will jump comically far if startled by touching them. They drop phantom membranes and slimeballs. 
 
 ## Cardinals
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+![placeholder](https://media.lcorpcity.com/img/web/cardinal.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Cardinals|Passive|⭐★★★★|
@@ -233,7 +233,7 @@ Frogs are passive animals that live in swamps, rivers, and on beaches. Frogs wil
 Cardinals are passive birds that live in forests.  You can identify them by their crimson red feathers, and their chirping.
 
 ## Vultures
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+![placeholder](https://media.lcorpcity.com/img/web/vulture.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Vultures|Passive|⭐★★★★|
@@ -243,7 +243,7 @@ Cardinals are passive birds that live in forests.  You can identify them by thei
 Vultures are passive birds, able to be spotted in deserts and badlands biomes.  They circle and swoop down to pick up the remains of those unfortunate enough to perish.
 
 ## Penguins
-![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
+![placeholder](https://media.lcorpcity.com/img/web/penguin.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Penguins|Passive|⭐★★★★|
