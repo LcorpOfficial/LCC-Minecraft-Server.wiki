@@ -223,7 +223,7 @@ Natural living Creatures from the overworld.
 Frogs are passive animals that live in swamps, rivers, and on beaches. Frogs will jump comically far if startled by touching them. They drop phantom membranes and slimeballs. 
 
 ## Cardinals
-![placeholder](https://media.lcorpcity.com/img/web/cardinal.gif)
+![placeholder](https://media.lcorpcity.com/img/web/cardinal.png)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Cardinals|Passive|⭐★★★★|
