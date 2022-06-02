@@ -223,7 +223,7 @@ Natural living Creatures from the overworld.
 Frogs are passive animals that live in swamps, rivers, and on beaches. Frogs will jump comically far if startled by touching them. They drop phantom membranes and slimeballs. 
 
 ## Cardinals
-![placeholder](https://media.lcorpcity.com/img/web/cardinal.png)
+![placeholder](https://media.lcorpcity.com/img/web/cardinal.gif)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Cardinals|Passive|⭐★★★★|
@@ -233,7 +233,7 @@ Frogs are passive animals that live in swamps, rivers, and on beaches. Frogs wil
 Cardinals are passive birds that live in forests.  You can identify them by their crimson red feathers, and their chirping.
 
 ## Vultures
-![placeholder](https://media.lcorpcity.com/img/web/vulture.png)
+![placeholder](https://media.lcorpcity.com/img/web/vulture.gif)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Vultures|Passive|⭐★★★★|
@@ -243,7 +243,7 @@ Cardinals are passive birds that live in forests.  You can identify them by thei
 Vultures are passive birds, able to be spotted in deserts and badlands biomes.  They circle and swoop down to pick up the remains of those unfortunate enough to perish.
 
 ## Penguins
-![placeholder](https://media.lcorpcity.com/img/web/penguin.png)
+![placeholder](https://media.lcorpcity.com/img/web/penguin.gif)
 | Name | Alignment | Difficulty |
 |-|-|-|
 |Penguins|Passive|⭐★★★★|
