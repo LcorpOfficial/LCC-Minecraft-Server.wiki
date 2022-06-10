@@ -12,6 +12,7 @@
 * [AutoCrafters](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/AutoCrafters)
 * [Audio Regions](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Audio-Regions)
 * [Player Shops](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Player-Shops)
+* [Waystones & Player Warps](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Waystones)
 * [Parties](https://mcmmo.fandom.com/wiki/Parties)
 * [Admin Shop](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Admin-Shops)
 * [Death Backpacks](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Death-Backpacks)
