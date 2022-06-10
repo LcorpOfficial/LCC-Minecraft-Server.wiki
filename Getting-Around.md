@@ -19,8 +19,6 @@
 
 | Command | Summary | Arguments |
 |-|-|-|
-| `/pw` | Opens the Warps Menu. Adding a category will open the menu to that category, but is optional. ||
-| `/pw <warpname>` | Directly teleports to the specified warp.|Warp Name|
 | `/pw set <args>` | Creates a Warp at your current location. Warp names cannot have spaces but does support color codes.|Warp Name|
 | `/pw category <warpname> <args>` | Sets the category for the specified Warp. |cities, farms, houses, other, shops|
 | `/pw icon <args> <warpname>` | Sets the icon for the specified Warp from the item in your hand. |set, remove|
