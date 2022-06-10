@@ -1,0 +1,11 @@
+![Waystone](https://media.lcorpcity.com/img/web/waystone.png)
+
+• Waystones are Craftable with a Beacon, Lodestone, & Obsidian Block.
+
+• `/wild` and `/home` can be run without a Waystone.
+
+• Right-Click with a Waystone to open the Player Warps menu to navigate to player-made warps.
+
+• You can still make warps anywhere, but to navigate to them without having a `/home` set you would need a Waystone.
+
+> to make Player Warps, see [here](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Getting-Around#player-warp-commands)
