@@ -8,4 +8,6 @@
 
 • You can still make warps anywhere, but to navigate to them without having a `/home` set you would need a Waystone.
 
+• To allow others to use a Waystone within a Claim, they would need AccessTrust.
+
 > to make Player Warps, see [here](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Getting-Around#player-warp-commands)
