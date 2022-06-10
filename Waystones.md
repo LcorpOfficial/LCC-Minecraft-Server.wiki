@@ -1,6 +1,6 @@
 ![Waystone](https://media.lcorpcity.com/img/web/waystone.png)
 
-• Waystones are Craftable with a Beacon, Lodestone, & Obsidian Block.
+• Waystones are Craftable with a Beacon, Lodestone, & Obsidian Block, and are located in major cities and popular locations.
 
 • `/wild` and `/home` can be run without a Waystone.
 
