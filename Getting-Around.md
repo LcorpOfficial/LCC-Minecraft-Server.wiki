@@ -36,6 +36,7 @@
 | `/kit claims` | Recieve a stick and golden shovel to claim with. ||
 | `/buyclaimblocks <args>` | Purchase claim blocks ($10 each) |#|
 | `/sellclaimblocks <args>` | sell back claim blocks ($10 each) |#|
+| `/abandonclaim` | Abandon the claim you are standing in and refund the claimblocks to you. ||
 | `/subdivideclaims` | Switch to Subdivision mode to make a smaller claim inside a top-level claim. ||
 | `/trust <name>` | Allow building and total access to your claim |Player Name/all|
 | `/containertrust <name>` | Allow access to containers to your claim |Player Name/all|
