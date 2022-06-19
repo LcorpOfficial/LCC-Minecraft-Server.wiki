@@ -9,6 +9,7 @@
 
 #  Gameplay Mechanics
 ### [FAQ](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/FAQ)
+* [Level Scaled Mobs](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Level-Scaled-Mobs)
 * [AutoCrafters](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/AutoCrafters)
 * [Audio Regions](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Audio-Regions)
 * [Player Shops](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Player-Shops)
