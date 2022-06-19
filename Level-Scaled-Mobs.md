@@ -1,4 +1,3 @@
-# Level Scaled Mobs
 
 Many of the typical mobs you encounter in the wild will have levels, or stat modifiers in place making them more challenging and rewarding as you continue your journey. Be careful travelling far out, as mobs can and will become much more dangerous as you go. Use this helpful guide to know your levels!
 
