@@ -3,7 +3,7 @@
 Many of the typical mobs you encounter in the wild will have levels, or stat modifiers in place making them more challenging and rewarding as you continue your journey. Be careful travelling far out, as mobs can and will become much more dangerous as you go. Use this helpful guide to know your levels!
 
 ## Stat Modifiers Per Level
-> Stat Modifiers are Additive, adding to the base stat of each mob per level.
+* Stat Modifiers are Additive, adding to the base stat of each mob per level.
 
 |Stat|Modifier|
 |-|-|
@@ -13,7 +13,7 @@ Many of the typical mobs you encounter in the wild will have levels, or stat mod
 |Movement Speed|0.5%|
 
 ## Level Ranges Based on Distance from Spawn
-> Spawn is based on Capital City's location.
+* Spawn is based on Capital City's location.
 
 |Distance From Spawn|Level Range|
 |-|-|
