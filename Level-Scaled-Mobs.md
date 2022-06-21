@@ -58,5 +58,5 @@ Many of the typical mobs you encounter in the wild will have levels, or stat mod
 |1-10|5-20||
 |11-20|20-30|Leather, Iron Nuggets, Gold Nuggets, Basic Energy Potion|
 |21-30|30-60|Leather, Iron Ingots, Gold Ingots, Intermediate Energy Potion|
-|31-35|80-120|Diamond, Emeralds Iron Ingots, Gold Ingots, Intemediate Energy Potion|
+|31-35|80-120|Diamond, Emeralds Iron Ingots, Gold Ingots, Intemerdiate Energy Potion|
 |36+|120-240|Diamond, Emeralds, Enchanted Golden Apple, Expert Energy Potion|
