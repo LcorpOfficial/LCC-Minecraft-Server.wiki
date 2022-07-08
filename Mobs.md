@@ -252,3 +252,12 @@ Vultures are passive birds, able to be spotted in deserts and badlands biomes.  
 
 Penguins are passive birds that reside in frozen biomes.  They can be seen slipping and sliding along the ice.
 
+## Jellyfish
+![placeholder](https://media.lcorpcity.com/img/web/jellyfishpurple.gif)
+| Name | Alignment | Difficulty |
+|-|-|-|
+|Jellyfish|Passive|⭐★★★★|
+
+### Description
+
+Jellyfish are usually found in warm oceans nearby coral reefs.  Be careful of these cute guys, they'll poison anything that get too close!  You can find various colors of them, including blue, pink, green, purple, and yellow.
