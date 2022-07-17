@@ -23,7 +23,7 @@
 * [Shulker Packs](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Shulker-Packs)
 * [Custom Map Art](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Map-art)
 * [Custom Crafting](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Custom-Crafting)
-* [MCMMO](https://mcmmo.fandom.com/wiki/McMMO_Wiki)
+* [MCMMO](https://wiki.mcmmo.org/)
 
 * [Player Elevators](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Player-Elevator)
 * [Karma & Alignment](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Karma--&-Alignment)
