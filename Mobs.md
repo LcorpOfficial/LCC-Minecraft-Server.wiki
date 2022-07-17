@@ -3,6 +3,8 @@ key:
 * Species: Adminborn/human/artificial/magic/undead/demonic/animal
 * Alignments: Passive/Neutral/Hostile/Ally
 * Difficulty Stars: ⭐⭐⭐⭐★
+* Element: [More info about Elements here!](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Elements) <img src="https://media.lcorpcity.com/img/web/fire.png" title="Fire" width="16"/> <img src="https://media.lcorpcity.com/img/web/ice.png" title="Ice" width="16"/> <img src="https://media.lcorpcity.com/img/web/stone.png" title="Stone" width="16"/> <img src="https://media.lcorpcity.com/img/web/lightning.png" title="drawing" width="16"/> <img src="https://media.lcorpcity.com/img/web/aqua.png" title="Aqua" width="16"/> <img src="https://media.lcorpcity.com/img/web/nature.png" title="Nature" width="16"/> <img src="https://media.lcorpcity.com/img/web/sonic.png" title="Sonic" width="16"/> <img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/> <img src="https://media.lcorpcity.com/img/web/radiant.png" title="Radiant" width="16"/> <img src="https://media.lcorpcity.com/img/web/admin.png" title="Admin" width="16"/> 
+
 
 ***
 
@@ -11,9 +13,9 @@ Creatures created by Admin means.
 
 ## Admin Sentinel
 ![placeholder](https://media.lcorpcity.com/img/web/sentinel.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Admin Sentinel|Neutral|⭐⭐⭐★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Admin Sentinel|Neutral|⭐⭐⭐★★|<img src="https://media.lcorpcity.com/img/web/admin.png" title="Admin" width="16"/><img src="https://media.lcorpcity.com/img/web/sonic.png" title="Sonic" width="16"/> |
 
 ### Description
 
@@ -21,9 +23,10 @@ Admin Sentinels are admin AI created to protect admin artifacts and locations fr
 
 ## Guard
 ![placeholder](https://media.lcorpcity.com/img/web/guard.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Guard|Neutral|⭐⭐★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Guard|Neutral|⭐⭐★★★|<img src="https://media.lcorpcity.com/img/web/admin.png" title="Admin" width="16"/> |
+
 
 ### Description
 
@@ -37,9 +40,10 @@ Player-like beings or NPCs.
 
 ## Bandits
 ![placeholder](https://media.lcorpcity.com/img/web/bandit.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Bandits|Hostile|⭐⭐★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Bandits|Hostile|⭐⭐★★★|<img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/> |
+
 
 ### Description
 
@@ -47,9 +51,10 @@ Bandits are humans whom prey on the weak and frail, and the occasional adventure
 
 ## Adventurers
 ![placeholder](https://media.lcorpcity.com/img/web/adventurer.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Bandits|Neutral|⭐★★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Bandits|Neutral|⭐★★★★|<img src="https://media.lcorpcity.com/img/web/radiant.png" title="Radiant" width="16"/> |
+
 
 ### Description
 
@@ -57,9 +62,10 @@ Adventurers are common folk who wanted to explore the world and help others, and
 
 ## Civilians
 ![placeholder](https://media.lcorpcity.com/img/web/citizen.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Bandits|Passive|⭐★★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Bandits|Passive|⭐★★★★|<img src="https://media.lcorpcity.com/img/web/radiant.png" title="Radiant" width="16"/> |
+
 
 ### Description
 
@@ -72,9 +78,10 @@ Machines and other Man-Made Entities.
 
 ## Spectra
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Spectra|Passive|⭐★★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Spectra|Passive|⭐★★★★|<img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/> <img src="https://media.lcorpcity.com/img/web/stone.png" title="Stone" width="16"/> |
+
 
 ### Description
 
@@ -83,9 +90,9 @@ The Spectra is a passive being living only in the Far End. They are anomalous cr
 
 ## Furnace Golem
 ![placeholder](https://media.lcorpcity.com/img/web/furnacegolem.gif)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Furnace Golem|Neutral|⭐★★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Furnace Golem|Neutral|⭐★★★★|<img src="https://media.lcorpcity.com/img/web/fire.png" title="Fire" width="16"/> <img src="https://media.lcorpcity.com/img/web/stone.png" title="Stone" width="16"/> |
 
 ### Description
 
@@ -94,9 +101,9 @@ Furnace Golems inhabit Capital city and Wiffatown, and run off burning coal. The
 
 ## Runelith
 ![placeholder](https://media.lcorpcity.com/img/web/runelith.gif)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Runelith|Hostile|⭐⭐⭐⭐★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Runelith|Hostile|⭐⭐⭐⭐★|<img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/> <img src="https://media.lcorpcity.com/img/web/stone.png" title="Stone" width="16"/> |
 
 ### Description
 
@@ -105,9 +112,9 @@ The Runelith is a floating golem that patrols the Far End, firing elemental magi
 
 ## Corrupted Golem
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Corrupted Golem|Hostile|⭐⭐⭐★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Corrupted Golem|Hostile|⭐⭐⭐★★|<img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/> <img src="https://media.lcorpcity.com/img/web/stone.png" title="Stone" width="16"/> |
 
 ### Description
 
@@ -115,9 +122,9 @@ Corrupted Golems are statues from end cities that were brought to life from Anti
 
 ## Armored Blaze
 ![placeholder](https://media.lcorpcity.com/img/web/armoredblaze.gif)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Armored Blaze|Agressive|⭐⭐⭐⭐★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Armored Blaze|Agressive|⭐⭐⭐⭐★| <img src="https://media.lcorpcity.com/img/web/fire.png" title="Fire" width="16"/> <img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/> <img src="https://media.lcorpcity.com/img/web/stone.png" title="Stone" width="16"/> |
 
 ### Description
 
@@ -130,9 +137,10 @@ Creatures born or created by what can only be described by magic.
 
 ## Pixies
 ![placeholder](https://media.lcorpcity.com/img/web/pixie.gif)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Pixies|Passive|⭐★★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Pixies|Passive|⭐★★★★|<img src="https://media.lcorpcity.com/img/web/nature.png" title="Nature" width="16"/> <img src="https://media.lcorpcity.com/img/web/radiant.png" title="Radiant" width="16"/> |
+
 
 ### Description
 
@@ -145,15 +153,19 @@ Entities that are from the afterlife.
 
 ## Skeleton Wizards
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Skeleton Wizards|Hostile|⭐⭐★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Skeleton Wizards|Hostile|⭐⭐★★★|<img src="https://media.lcorpcity.com/img/web/fire.png" title="Fire" width="16"/> <img src="https://media.lcorpcity.com/img/web/ice.png" title="Ice" width="16"/> <img src="https://media.lcorpcity.com/img/web/stone.png" title="Stone" width="16"/> <img src="https://media.lcorpcity.com/img/web/lightning.png" title="drawing" width="16"/> <img src="https://media.lcorpcity.com/img/web/aqua.png" title="Aqua" width="16"/> <img src="https://media.lcorpcity.com/img/web/nature.png" title="Nature" width="16"/> <img src="https://media.lcorpcity.com/img/web/sonic.png" title="Sonic" width="16"/> <img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/> <img src="https://media.lcorpcity.com/img/web/radiant.png" title="Radiant" width="16"/> |
+
+### Description
+
+Skeleton Wizards come in all types of Elemental varieties and levels of difficulty, but are considered a common nuisance in the overworld. They can be tricky to deal with in groups! 
 
 ## Polter
 ![placeholder](https://media.lcorpcity.com/img/web/polter.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Polter|Hostile|⭐★★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Polter|Hostile|⭐★★★★|<img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/>|
 
 ### Description
 
@@ -161,9 +173,9 @@ Polters haunt locations that have seen great horrors, floating through the walls
 
 ## Skeletal Knight
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Skeletal Knight|Hostile|⭐⭐⭐★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Skeletal Knight|Hostile|⭐⭐⭐★★|<img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/>|
 
 ### Description
 
@@ -171,19 +183,19 @@ Skeletal Knights served the Skeleton King in his reign of terror. They have a cr
 
 ## Wraith
 ![placeholder](https://media.lcorpcity.com/img/web/wraith.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Wraith|Hostile|⭐⭐⭐★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Wraith|Hostile|⭐⭐⭐★★|<img src="https://media.lcorpcity.com/img/web/sonic.png" title="Sonic" width="16"/> <img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/>
 
 ### Description
 
 The Wraith is a dark reaper-like entity that can phase through walls. They chase those who wander too close mercilessly. While their defense is low their ability to fly gives them the advantage in the Far End. Flying away won't save you, as they have learnt how to use Elytras.
 
 ## Fallen Soldier
-![placeholder](https://media.lcorpcity.com/img/web/fallensoldier.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Fallen Soldier|Hostile|⭐★★★★|
+![placeholder](https://media.lcorpcity.com/img/web/fallensoldier.gif)
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Fallen Soldier|Hostile|⭐★★★★|<img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/> <img src="https://media.lcorpcity.com/img/web/admin.png" title="Admin" width="16"/> |
 
 ### Description
 
@@ -198,9 +210,9 @@ Entities that originate in the Demon Realm.
 
 ## Demons
 ![placeholder](https://media.lcorpcity.com/img/web/demons.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Demons|Hostile|⭐⭐⭐★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Demons|Hostile|⭐⭐⭐★★|<img src="https://media.lcorpcity.com/img/web/fire.png" title="Fire" width="16"/> <img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/> |
 
 ### Description
 
@@ -212,21 +224,21 @@ Demons inhabit the Demon Realm serving the Princess and the King. They can be ma
 # Animal
 Natural living Creatures from the overworld.
 
-## Frogs
+## Toads
 ![placeholder](https://media.lcorpcity.com/img/web/thisisfine.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Frogs|Passive|⭐★★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Frogs|Passive|⭐★★★★|<img src="https://media.lcorpcity.com/img/web/aqua.png" title="Aqua" width="16"/> <img src="https://media.lcorpcity.com/img/web/nature.png" title="Nature" width="16"/> |
 
 ### Description
 
-Frogs are passive animals that live in swamps, rivers, and on beaches. Frogs will jump comically far if startled by touching them. They drop phantom membranes and slimeballs. 
+Toads are passive animals that live in swamps, rivers, and on beaches. Toads will jump comically far if startled by touching them. They drop phantom membranes and slimeballs. 
 
 ## Cardinals
 ![placeholder](https://media.lcorpcity.com/img/web/cardinal.png)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Cardinals|Passive|⭐★★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Cardinals|Passive|⭐★★★★| <img src="https://media.lcorpcity.com/img/web/nature.png" title="Nature" width="16"/> <img src="https://media.lcorpcity.com/img/web/sonic.png" title="Sonic" width="16"/> 
 
 ### Description
 
@@ -234,9 +246,9 @@ Cardinals are passive birds that live in forests.  You can identify them by thei
 
 ## Vultures
 ![placeholder](https://media.lcorpcity.com/img/web/vulture.gif)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Vultures|Passive|⭐★★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Vultures|Passive|⭐★★★★|<img src="https://media.lcorpcity.com/img/web/stone.png" title="Stone" width="16"/>  <img src="https://media.lcorpcity.com/img/web/sonic.png" title="Sonic" width="16"/> 
 
 ### Description
 
@@ -244,9 +256,9 @@ Vultures are passive birds, able to be spotted in deserts and badlands biomes.  
 
 ## Penguins
 ![placeholder](https://media.lcorpcity.com/img/web/penguin.gif)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Penguins|Passive|⭐★★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Penguins|Passive|⭐★★★★|<img src="https://media.lcorpcity.com/img/web/ice.png" title="Ice" width="16"/> <img src="https://media.lcorpcity.com/img/web/sonic.png" title="Sonic" width="16"/> 
 
 ### Description
 
@@ -254,9 +266,9 @@ Penguins are passive birds that reside in frozen biomes.  They can be seen slipp
 
 ## Jellyfish
 ![placeholder](https://media.lcorpcity.com/img/web/jellyfishpurple.gif)
-| Name | Alignment | Difficulty |
-|-|-|-|
-|Jellyfish|Passive|⭐★★★★|
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Jellyfish|Passive|⭐★★★★|<img src="https://media.lcorpcity.com/img/web/aqua.png" title="Aqua" width="16"/> <img src="https://media.lcorpcity.com/img/web/nature.png" title="Nature" width="16"/> 
 
 ### Description
 
