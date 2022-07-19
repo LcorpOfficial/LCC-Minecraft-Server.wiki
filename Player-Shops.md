@@ -8,6 +8,7 @@ After you completed those steps should an item be displayed on top; A blank sign
 A Shop may not be created if there is no space around the chest to place down a sign.
 
 Player Shops support all kinds of chests including double chests and barrels!
+Claims will expire after 60 days of inactivity.
 
 ### Additional Features
 
