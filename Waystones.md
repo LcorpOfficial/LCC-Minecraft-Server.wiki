@@ -11,3 +11,5 @@
 • To allow others to use a Waystone within a Claim, they would need AccessTrust.
 
 > to make Player Warps, see [here](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Getting-Around#player-warp-commands)
+
+Player Warps will expire after 60 days of inactivity.
