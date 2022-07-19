@@ -1,6 +1,7 @@
 ## Usage
 
 There are 3 different usage types: Selling, Renting and Leasing claims.
+Claims will expire after 60 days of inactivity.
 
 * Note: For commands reference, see [here](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Getting-Around#real-estate-commands).
 
