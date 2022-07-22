@@ -1,4 +1,6 @@
 # [Main Page](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki)
+### [FAQ](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/FAQ)
+
 # Commands 
 
 ### Interaction
@@ -8,7 +10,6 @@
 * [Rank Commands](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Rank-Commands)
 
 #  Gameplay Mechanics
-### [FAQ](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/FAQ)
 * [Level Scaled Mobs](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Level-Scaled-Mobs)
 * [AutoCrafters](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/AutoCrafters)
 * [Elements](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Elements)
