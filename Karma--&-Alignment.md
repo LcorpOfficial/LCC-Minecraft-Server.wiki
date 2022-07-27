@@ -1,4 +1,7 @@
 ## Karma & Alignment
+![karma](https://media.lcorpcity.com/img/web/karma.png)
+
+
 • Killing Civilians, Villagers, Guards, Iron Golems and the like will lower your karma, thus sending you toward a more evil alignment.
   - Killing animals does not count for this.
 > Excluding cats, you monsters.
@@ -15,4 +18,10 @@ Upon receiving karma, you will be notified of how much you get in any direction 
 
 The scale for Karma and your alignment is shown here.
 
-![karma](https://media.lcorpcity.com/img/web/karma.png)
+|Level|Alignment|Symbol|
+|-|-|-|
+|0-19|Pure Evil|☠️|
+|20-39|Pure Evil|💀|
+|40-59|Neutral|☯️|
+|60-79|Good|🤍|
+|0-100|Pure Good|💚|
