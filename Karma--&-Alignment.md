@@ -23,5 +23,5 @@ The scale for Karma and your alignment is shown here.
 |0-19|Pure Evil|☠️|
 |20-39|Pure Evil|💀|
 |40-59|Neutral|☯️|
-|60-79|Good|🤍|
-|0-100|Pure Good|💚|
+|60-79|Good|💚|
+|0-100|Pure Good|🤍|
