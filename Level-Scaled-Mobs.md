@@ -6,8 +6,9 @@ Many of the typical mobs you encounter in the wild will have levels, or stat mod
 
 |Stat|Modifier|
 |-|-|
-|Health|10%|
-|Melee Damage|15%|
+|Health|8%|
+|Melee Damage|25%|
+|Ability Damage|7.5%|
 |Knockback Resistance|1%|
 |Movement Speed|0.5%|
 
@@ -24,8 +25,8 @@ Many of the typical mobs you encounter in the wild will have levels, or stat mod
 |8001-10|19-21|
 |10001-12|22-25|
 |12001-14|26-29|
-|14001-15|30-33|
-|15001-20|34-40|
+|14001-15|30-44|
+|15001-20|45-50|
 
 ## Equipment Tiers Per Level
 * Tiered Equipment is applied, at random, with a 20% chance per item.
@@ -44,7 +45,7 @@ Many of the typical mobs you encounter in the wild will have levels, or stat mod
 |20-35|Random Iron|
 |30-39|Random Diamond|
 |36-39|Random Netherite|
-|40|Full Netherite|
+|40+|Full Netherite|
 
 ## Level Scale-Based Drops
 * These are additional drops that can only be obtained by killing a level scaled mob directly as a player.
