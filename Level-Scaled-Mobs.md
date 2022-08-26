@@ -6,7 +6,7 @@ Many of the typical mobs you encounter in the wild will have levels, or stat mod
 
 |Stat|Modifier|
 |-|-|
-|Health|8%|
+|Health|5%|
 |Melee Damage|25%|
 |Ability Damage|7.5%|
 |Knockback Resistance|1%|
