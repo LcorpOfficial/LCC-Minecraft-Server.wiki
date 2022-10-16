@@ -7,7 +7,7 @@
 * [Social](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Social)
 * [Rank Commands](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Rank-Commands)
 
-#  Gameplay Mechanics
+# Gameplay Mechanics
 * [Level Scaled Mobs](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Level-Scaled-Mobs)
 * [AutoCrafters](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/AutoCrafters)
 * [Elements](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Elements)
@@ -24,7 +24,6 @@
 * [Custom Map Art](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Map-art)
 * [Custom Crafting](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Custom-Crafting)
 * [MCMMO](https://wiki.mcmmo.org/)
-
 * [Player Elevators](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Player-Elevator)
 * [Karma & Alignment](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Karma--&-Alignment)
 * [Mobcaps & Spawn Cages](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Mobcaps-Spawn-Cages)
