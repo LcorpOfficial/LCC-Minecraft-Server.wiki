@@ -13,6 +13,7 @@
 * [Level Scaled Mobs](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Level-Scaled-Mobs)
 * [AutoCrafters](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/AutoCrafters)
 * [Elements](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Elements)
+* [Followers](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Followers)
 * [Audio Regions](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Audio-Regions)
 * [Player Shops](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Player-Shops)
 * [Waystones & Player Warps](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Waystones)
