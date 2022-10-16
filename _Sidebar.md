@@ -2,8 +2,6 @@
 ### [FAQ](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/FAQ)
 
 # Commands 
-
-### Interaction
 * [Economy](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Economy)
 * [Getting Around](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Getting-Around)
 * [Social](https://github.com/LcorpOfficial/LCC-Minecraft-Server/wiki/Social)
