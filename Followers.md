@@ -1,4 +1,7 @@
-<img src="https://user-images.githubusercontent.com/73314328/196031172-383171cb-7192-4f35-8e5c-d24e1afb9537.png" title="Followers" width="256"/>
+<img src="https://user-images.githubusercontent.com/73314328/196031645-62a10696-7eaa-4ca6-84e8-a5ad143fb191.png" title="Followers" width="320"/>
+
+
+
 
 Followers are able to be unlocked by in-game events, quests, or special circumstances. Some things to note about followers are that they can sometimes have abilities or are just cosmetic. Some can be damaged and fight, and some cannot be damaged at all if they are cosmetic or do not engage in combat. 
 
