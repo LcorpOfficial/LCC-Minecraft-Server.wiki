@@ -1,14 +1,21 @@
 # MobCaps
-<img src="https://media.lcorpcity.com/img/web/mobcap.png" title="Followers" width="128"/>
+<img src="https://media.lcorpcity.com/img/web/mobcap.png" title="mobcaps" width="128"/>
 
-MobCaps can capture mobs to be moved to another location, or to convert a Spawn Cage.
+MobCaps come in two types, and can capture mobs to be moved to another location, or to convert a Spawn Cage.
 
 When capturing a mob, all attributes except it's Type (Villager, Chicken, etc.) will not be retained. A mobcap will however show what level it was when it was captured, but that will change to it's appropriate level when and where it is re-summoned.
 
-Details on what mobs can be captured and Spawn Cages can be converted are below. If a mob is not on the list, it is either not yet implemented, unable to be captured, or is too complex to capture.
+# Spawn Cages
+
+<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/cf/Spawner_with_fire.png" title="spawner" width="128"/>
+
+Spawn Cages can be picked up via mining them with silk touch, with either a Diamond or Netherite Pickaxe **ONLY**. When placing one back down, you will only be able to have 1/chunk at a time. You can convert a Spawn Cage to summon a different mobtype based on the table below.
+
 ## MobCap
 
-|Mob|Convert Spawn Cage|
+Details on what mobs can be captured and Spawn Cages can be converted are below. If a mob is not on the list, it is either not yet implemented, unable to be captured, or is too complex to capture.
+
+|Capturable Mob|Convert Spawn Cage|
 |-|-|
 |AXOLOTL|✅|
 |BAT|✅|
@@ -48,7 +55,7 @@ Details on what mobs can be captured and Spawn Cages can be converted are below.
 ## Enhanced MobCap
 Enhanced MobCaps can capture the same mobs as a normal MobCap by default, but can also capture more powerful or hostile mobs.
 
-|Mob|Convert Spawn Cage|
+|Capturable Mob|Convert Spawn Cage|
 |-|-|
 |BLAZE|✅|
 |CAVE SPIDER|✅|
