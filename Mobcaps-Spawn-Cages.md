@@ -1,94 +1,82 @@
-## Mob Capture Capsules (Mobcaps)
+# MobCaps
+<img src="https://media.lcorpcity.com/img/web/mobcap.png" title="Followers" width="128"/>
 
-![mobcap](https://media.lcorpcity.com/img/web/mobcap.png)
+MobCaps can capture mobs to be moved to another location, or to convert a Spawn Cage.
 
-• Mobcaps can only be used once a player has reached Citizen.
+When capturing a mob, all attributes except it's Type (Villager, Chicken, etc.) will not be retained. A mobcap will however show what level it was when it was captured, but that will change to it's appropriate level when and where it is re-summoned.
 
-• Throw the Mobcap to capture a mob into a capsule, which you can respawn.
+Details on what mobs can be captured and Spawn Cages can be converted are below. If a mob is not on the list, it is either not yet implemented, unable to be captured, or is too complex to capture.
+## MobCap
 
-• Currently, mobs will reset any trades, data, stats, or otherwise when captured.
+|Mob|Convert Spawn Cage|
+|-|-|
+|AXOLOTL|✅|
+|BAT|✅|
+|BEE|✅|
+|CAT|✅|
+|CHICKEN|✅|
+|COD|✅|
+|COW|✅|
+|DOLPHIN|✅|
+|DONKEY|✅|
+|FOX|✅|
+|GLOW SQUID|✅|
+|GOAT|✅|
+|HORSE|✅|
+|LLAMA|✅|
+|MULE|✅|
+|MUSHROOM COW|✅|
+|OCELOT|✅|
+|PANDA|✅|
+|PARROT|✅|
+|PIG|✅|
+|POLAR BEAR|✅|
+|PUFFERFISH|✅|
+|RABBIT|✅|
+|SALMON|✅|
+|SHEEP|✅|
+|SKELETON HORSE|✅|
+|STRIDER|✅|
+|SQUID|✅|
+|TRADER LLAMA|✅|
+|TROPICAL FISH|✅|
+|TURTLE|✅|
+|WOLF|✅|
+|ZOMBIE HORSE|✅|
 
-• You cannot capture protected, tamed, custom, or named, mobs.
 
+## Enhanced MobCap
+Enhanced MobCaps can capture the same mobs as a normal MobCap by default, but can also capture more powerful or hostile mobs.
 
-## Spawn Cages
-
-• Spawn Cages can be mined with a Diamond or Netherite pickaxe with Silk Touch.
-
-• Spawn Cages are limited to have 1 placed per chunk.
-
-• Mob farms of any kind should not include more than 50 mobs per chunk, and entity cramming is not allowed. Spread farms apart well enough to not cause unnecessary amounts of lag.
-
-
-### Mobs by type
-
-| Mob Type | Can Mobcap | Spawn Cage |
-|-|-|-|
-AXOLOTL | yes | yes |
-BAT | yes | yes |
-BEE | yes | yes |
-BLAZE | yes | yes |
-CAT | yes | yes |
-CAVE SPIDER | yes | yes |
-CHICKEN | yes | yes |
-COD | yes | yes |
-COW | yes | yes |
-CREEPER | yes | yes |
-DOLPHIN | yes | yes |
-DONKEY | yes | yes |
-DROWNED | yes | yes |
-ELDER GUARDIAN | no | no |
-ENDERMAN | yes | yes |
-ENDERMITE | yes | yes |
-EVOKER | yes | no |
-FOX | yes | yes |
-GHAST | yes | yes |
-GLOW SQUID | yes | yes |
-GOAT | yes | yes |
-GUARDIAN | yes | yes |
-HOGLIN | yes | yes |
-HORSE | yes | yes |
-HUSK | yes | yes |
-LLAMA | yes | yes |
-MAGMA CUBE | yes | yes |
-MULE | yes | yes |
-MUSHROOM COW | yes | yes |
-OCELOT | yes | yes |
-PANDA | yes | yes |
-PARROT | yes | yes |
-PHANTOM | yes | yes |
-PIG | yes | yes |
-PIG ZOMBIE | yes | yes |
-PIGLIN | yes | no |
-PIGLIN_BRUTE | yes | no |
-PILLAGER | yes | no |
-POLAR BEAR | yes | yes |
-PUFFERFISH | yes | yes |
-RABBIT | yes | yes |
-RAVAGER | yes | no |
-SALMON | yes | yes |
-SHEEP | yes | yes |
-SHULKER | yes | yes |
-SILVERFISH | yes | yes |
-SKELETON HORSE | yes | yes |
-SKELETON | yes | yes |
-SLIME | yes | yes |
-SPIDER | yes | yes |
-STRAY | yes | yes |
-STRIDER | yes | yes |
-SQUID | yes | yes |
-TRADER LLAMA | yes | yes |
-TROPICAL FISH | yes | yes |
-TURTLE | yes | yes |
-VEX | yes | yes |
-VILLAGER | yes | no |
-VINDICATOR | yes | no |
-WANDERING TRADER | yes | no |
-WITHER SKELETON | yes | yes |
-WITCH | no | no |
-WOLF | yes | yes |
-ZOMBIE | yes | yes |
-ZOMBIE HORSE | yes | yes |
-ZOMBIE VILLAGER | yes | no |
-ZOMBIFIED PIGLIN | yes | yes |
-ZOGLIN | yes | no |
+|Mob|Convert Spawn Cage|
+|-|-|
+|BLAZE|✅|
+|CAVE SPIDER|✅|
+|CREEPER|✅|
+|DROWNED|✅|
+|ENDERMAN|✅|
+|ENDERMITE|✅|
+|EVOKER|❌|
+|GHAST|✅|
+|GUARDIAN|✅|
+|HOGLIN|✅|
+|HUSK|✅|
+|MAGMA CUBE|✅|
+|PHANTOM|✅|
+|PIG ZOMBIE|✅|
+|PIGLIN|❌|
+|PILLAGER|❌|
+|RAVAGER|❌|
+|SHULKER|✅|
+|SILVERFISH|✅|
+|SKELETON|✅|
+|SLIME|✅|
+|SPIDER|✅|
+|STRAY|✅|
+|VEX|✅|
+|VINDICATOR|❌|
+|WITHER SKELETON|✅|
+|VILLAGER|❌|
+|ZOMBIE|✅|
+|ZOMBIFIED PIGLIN|❌|
+|ZOGLIN|✅|
