@@ -27,7 +27,7 @@
 
 | Command | Summary | Arguments |
 |-|-|-|
-| `/qs create` | Creates a Player Shop from the item in your hand.||
+| `/qs create <args>` | Creates a Player Shop from the item in your hand.|price|
 | `/qs buy/sell` | Changes a Shop to buying or selling mode. ||
 | `/qs price` | Changes a Shop's price. ||
 | `/qs remove` | Removes a Shop. ||
