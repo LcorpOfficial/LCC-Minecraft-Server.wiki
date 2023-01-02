@@ -1,5 +1,5 @@
 ## How to create a shop
-To create a shop, place down a chest and **left-click** it with the amount of items you want to sell.
+To create a shop, place down a chest and **crouch + left-click** it with the amount of items you want to sell.
 For example: If I want to sell 16 diamonds will I need to hold 16 diamonds in my hand and **left-click** the chest with it.
 
 You will then be prompted to type in the chat how much you would like to sell this item for.
