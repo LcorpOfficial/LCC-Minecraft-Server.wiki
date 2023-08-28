@@ -35,17 +35,18 @@ Features of bosses in this tier include:
 
 ### ⭐⭐⭐★★
 
-|||
-|-|-|
+|[`Demon Royalty`](#demon-royalty)|
+|-|
+|<img src="https://media.lcorpcity.com/img/web/demonprincess.png" title="Demon Princess" width="64"/><img src="https://media.lcorpcity.com/img/web/demonking.png" title="Demon King" width="64"/>|
 
 Recommended Participants: `4-6`
 
 Features of bosses in this tier include:
 - 1-hour cooldown
+- 2 Combat Phases
 - Player-Based Level Scaling
 - Higher HP and Stats
 - Unique Abilities
-
 
 ### ⭐⭐⭐⭐★
 
@@ -134,8 +135,56 @@ The Captain eventually perished, his purpose lingering even in death. His skelet
 
 ### Description
 
-At one point a typical beekeeper, this villager became a crazed magician overflowing with corrupted energy. It is rumored that his powers came from a cataclysmic event in the past in which he was simply in the wrong place, at the wrong time. He now hides away on Bee Haven Island in exile.
+At one
+ point a typical beekeeper, this villager became a crazed magician overflowing with corrupted energy. It is rumored that his powers came from a cataclysmic event in the past in which he was simply in the wrong place, at the wrong time. He now hides away on Bee Haven Island in exile.
 
+## Demon Royalty
+<img src="https://media.lcorpcity.com/img/web/demonprincess.png" title="Demon Princess" width="64"/><img src="https://media.lcorpcity.com/img/web/demonking.png" title="Demon King" width="64"/>
+
+| Name | Species | Alignment | Difficulty | Element |
+|-|-|-|-|-|
+|Demon Royalty|Demonic|Hostile|⭐⭐⭐★★|<img src="https://media.lcorpcity.com/img/web/fire.png" title="Fire" width="16"/>|
+
+### Noteworthy Abilities 
+
+Demon Princess:
+- Summons Demons
+- Blue-Flame Fireball
+- Burning Rejection
+
+Demon King:
+- Physical Attacks
+- King's Wrath (Berserk)
+
+### Description
+
+The Demon Royal Pair engages in battle back-to-back, instead of being 2 phases.
+
+The Demon Princess, with a focus on magic, wields the power to summon demon underlings during combat. While she surpasses 100 years of age, her uniqueness lies in magical wings that set her apart from common demons, who are only capable of basic levitation.
+
+The Demon King holds dominion over Witherfell, the capital of the Demon Realm. His berserk ability rivals the strength of the AntiAdmin Corruptor, albeit briefly. Primarily a physical fighter, he reserves his magical prowess for rare instances unlike his daughter. He is very prideful and protective of his family and his domain.
+
+## Redstone Titan
+<img src="https://github.com/LcorpOfficial/LCC-Minecraft-Server/assets/73314328/937e6990-0a63-4564-b37c-1ad2e3c3e1a5" title="Redstone Titan" width="128"/>
+
+| Name | Species | Alignment | Difficulty | Element |
+|-|-|-|-|-|
+|Redstone Titan|Adminborn|Hostile|⭐⭐⭐★★|<img src="https://media.lcorpcity.com/img/web/stone.png" title="Stone" width="16"/><img src="https://media.lcorpcity.com/img/web/lightning.png" title="Lightning" width="16"/> |
+
+### Noteworthy Abilities 
+
+- Physical Attacks
+- Dispenser Cannon
+- Heavy Slam
+- Piston Grab
+- Magma Sweep
+- Flamethrower
+- Slime Dispatchment
+- Earthquake Leap
+
+### Description
+
+Originally forged by the Admins, the Redstone Titan is a formidable automaton powered by an Admin Lexicon core and redstone components. Its purpose is to safeguard ancient ruins, and it slipped into dormancy following the first Admin War. The Titan's design legacy also influenced the creation of Iron Golems in villages, knowledge passed down through generations of villagers.
 
 
 ## The Antiadmin Corruptor
