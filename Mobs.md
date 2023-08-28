@@ -120,15 +120,6 @@ The Runelith is a floating golem that patrols the Far End, firing elemental magi
 
 Corrupted Golems are statues from end cities that were brought to life from AntiAdmin energy which erupted from the Lexicon when the Architect damaged it. After creation, the admin banished them to the Far End where they wander indefinitely.
 
-## Armored Blaze
-![placeholder](https://media.lcorpcity.com/img/web/armoredblaze.gif)
-| Name | Alignment | Difficulty | Element |
-|-|-|-|-|
-|Armored Blaze|Agressive|⭐⭐⭐⭐★| <img src="https://media.lcorpcity.com/img/web/fire.png" title="Fire" width="16"/> <img src="https://media.lcorpcity.com/img/web/corrupt.png" title="Corrupt" width="16"/> <img src="https://media.lcorpcity.com/img/web/stone.png" title="Stone" width="16"/> |
-
-### Description
-
-Armored Blazes are large creatures with Netherite-plated armor made by ancient Piglins. They originally were made to protect Bastions from intruders but now wander the Nether aimlessly. They have a stonecutter blade attached to their arm making it a devastating weapon. Over the past thousands of years, they have forgotten how to fly and shoot fireballs making them distant from their armorless counterparts.
 
 ***
 
