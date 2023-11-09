@@ -264,3 +264,13 @@ Penguins are passive birds that reside in frozen biomes.  They can be seen slipp
 ### Description
 
 Jellyfish are usually found in warm oceans nearby coral reefs.  Be careful of these cute guys, they'll poison anything that get too close!  You can find various colors of them, including blue, pink, green, purple, and yellow.
+
+## Dragonfly
+![placeholder](https://media.lcorpcity.com/img/web/dragonfly.gif)
+| Name | Alignment | Difficulty | Element |
+|-|-|-|-|
+|Dragonflies|Passive|⭐★★★★| <img src="https://media.lcorpcity.com/img/web/nature.png" title="Nature" width="16"/>
+
+### Description
+
+Dragonflies are small insects found in most swamps and rivers.  Outside of LCC, they can be found helping humans control populations of pest insects.
