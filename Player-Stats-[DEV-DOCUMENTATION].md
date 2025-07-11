@@ -14,6 +14,8 @@ These stats are leveled up via experience in their respective stat type.
 |Excavation|chance for double drops and mining speed(?)
 |Smithing|improves quality of smithed materials
 |Energy|provides the capacity of energy that magic can make use of.
+|Crit Rate|How often crits occur
+|Crit Damage|How much damage is added to base when crit occurs.
 |Base ATK|affects physical damage inflicted, and used for other calculations.
 |Base DEF|affects physical damage resistance, and used for other calculations.
 
