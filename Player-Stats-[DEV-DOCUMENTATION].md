@@ -6,6 +6,7 @@ These stats are leveled up via experience in their respective stat type.
 |-|-|
 |Fortitude|Handles HP and satiation|
 |Karma|Morality coverage. this is read on a scale from 0-100 whereas values `>60` = good, and `<40` are evil|
+|Luck|Luck determines loot quality chances and sometimes other RNG aspects.
 |Agility|handles speed of player, attack speed, dodging chance, water breathing, and fall damage.
 |Fishing|treasure chance
 |Raising|skill level for taming and commanding followers.
